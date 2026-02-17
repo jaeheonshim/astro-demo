@@ -1,0 +1,23 @@
+{
+  "main": "dist/_worker.js/index.js",
+  "name": "astro-demo",
+  "compatibility_date": "2025-09-27",
+  "compatibility_flags": [
+    "global_fetch_strictly_public",
+    "nodejs_compat"
+  ],
+  "assets": {
+    "binding": "ASSETS",
+    "directory": "dist"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "vpc_services": [
+    {
+      "binding": "PRIVATE_API",
+      "service_id": "019c6ce6-5955-7290-9ae8-48d95ab8b0b0"
+    }
+  ]
+}
