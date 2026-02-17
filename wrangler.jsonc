@@ -17,7 +17,7 @@
   "vpc_services": [
     {
       "binding": "PRIVATE_API",
-      "service_id": "019c6ce6-5955-7290-9ae8-48d95ab8b0b0"
+      "service_id": "019c6d9b-729d-7a40-a241-23bc7e344cb6"
     }
   ]
 }
